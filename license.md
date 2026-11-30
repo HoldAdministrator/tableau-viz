@@ -45,7 +45,7 @@ Tired of the standard bar and line charts? This collection includes custom Table
 
 ### 🔗 Ready to elevate your data?
 
-[![Get Viz](https://img.shields.io/badge/📊_GET_VIZ-E55D26?style=for-the-badge&logoColor=white)](https://share.google/rsB3vtgz5k1waIMQw)
+[![Get Viz](https://img.shields.io/badge/📊_GET_VIZ-E55D26?style=for-the-badge&logoColor=white)](https://share.google/MYrHU2Bn4VFh8M5Zm)
 
 </div>
 
@@ -78,7 +78,7 @@ Finally, we emphasize **Context over Decoration**. Every line, every color, and 
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-F4A261?style=for-the-badge&logoColor=black)](https://share.google/rsB3vtgz5k1waIMQw)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-F4A261?style=for-the-badge&logoColor=black)](https://share.google/MYrHU2Bn4VFh8M5Zm)
 
 </div>
 
@@ -131,7 +131,7 @@ Please read our `CONTRIBUTING.md` for detailed guidelines on submitting workbook
 
 ### 🚀 Start visualizing your data today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/rsB3vtgz5k1waIMQw)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=white)](https://share.google/MYrHU2Bn4VFh8M5Zm)
 
 <sub>Crafted with precision and ❤️ by the Tableau Viz community</sub>
 
